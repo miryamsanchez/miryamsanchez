@@ -123,6 +123,16 @@ empresariales para desarrollar soluciones útiles.
 
 - Enseñanza de Álgebra y Trigonometría.
 
+### 🏢 Experiencia con sistemas empresariales
+
+Experiencia profesional utilizando soluciones ERP y CRM
+en diferentes entornos empresariales.
+
+- Administración funcional del ERP S10.
+- Gestión de usuarios, permisos y consultas.
+- Uso de Salesforce CRM en procesos comerciales.
+- Comprensión de flujos de trabajo y necesidades empresariales.
+
 ---
 
 ## 🚀 Proyectos destacados
