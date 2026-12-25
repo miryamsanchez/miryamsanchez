@@ -106,6 +106,7 @@ empresariales para desarrollar soluciones útiles.
 ### 🏢 Sistemas empresariales
 
 ![ERP S10](https://img.shields.io/badge/ERP_S10-174A67?style=for-the-badge)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
 
 ---
 
