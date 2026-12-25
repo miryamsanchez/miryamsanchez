@@ -1,8 +1,8 @@
-# 👋 ¡Hola! Soy Miryam Sánchez Torre
+# 👋 ¡Hola! Soy Miryam R. Sánchez Torre
 
 ### 💻 Ingeniera de Sistemas | Máster en Ingeniería Informática
 
-🌍 **De Perú a España, conectando tecnología, personas y procesos.**
+🌍 **Conectando tecnología, personas y procesos.**
 
 Soy Ingeniera Informática y actualmente curso el Máster en Ingeniería Informática
 en la Universidade da Coruña.
