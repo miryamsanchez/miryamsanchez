@@ -18,9 +18,9 @@ Soy Ingeniera de Sistemas titulada en Perú y actualmente
 curso el Máster en Ingeniería Informática en la
 Universidade da Coruña, España.
 
-Mi trayectoria combina experiencia en análisis de sistemas,
-administración de ERP, soporte de aplicaciones y docencia
-universitaria.
+Mi trayectoria profesional combina experiencia en análisis
+de sistemas, administración de soluciones ERP, soporte de
+aplicaciones y docencia universitaria.
 
 Me interesa comprender la tecnología desde una visión
 integral, conectando sistemas, datos y necesidades
