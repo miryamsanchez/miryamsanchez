@@ -1,4 +1,8 @@
-<div align="center">
+<p align="center">
+  <img src="banner-miryam.png"
+       alt="Visión global de la ingeniería y la tecnología"
+       width="100%">
+</p><div align="center">
 
 # 👋 ¡Hola! Soy Miryam R. Sánchez Torre
 
