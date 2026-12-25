@@ -44,29 +44,64 @@ empresariales para desarrollar soluciones útiles.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+
+### 🌐 Desarrollo web
+
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
 ### 🗄️ Bases de datos
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-B%C3%A1sico-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
-### 🌐 Desarrollo web
-
-![Flask](https://img.shields.io/badge/Flask-3B718F?style=for-the-badge&logo=flask&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-
-### 📊 Datos e inteligencia artificial
+### 📊 Análisis de datos
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
 
-### ⚙️ Herramientas
+### 🤖 Inteligencia artificial y datos
+
+![LLM](https://img.shields.io/badge/LLM-305C80?style=for-the-badge)
+![Netica](https://img.shields.io/badge/Netica-456789?style=for-the-badge)
+![SPARQL](https://img.shields.io/badge/SPARQL-005A9C?style=for-the-badge)
+![Apache Jena](https://img.shields.io/badge/Apache_Jena-D22128?style=for-the-badge)
+
+### 🔎 Recuperación de información
+
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Scrapy](https://img.shields.io/badge/Scrapy-60A839?style=for-the-badge)
+
+### ⚙️ Desarrollo y herramientas
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+
+### 📋 Gestión, soporte y virtualización
+
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+![TeamViewer](https://img.shields.io/badge/TeamViewer-0E8EE7?style=for-the-badge)
+
+### 🎨 Diseño y productividad
+
+![Adobe](https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white)
+![Word](https://img.shields.io/badge/Word-2B579A?style=for-the-badge)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge)
+
+### 🏢 Sistemas empresariales
+
+![ERP S10](https://img.shields.io/badge/ERP_S10-174A67?style=for-the-badge)
 
 ---
 
